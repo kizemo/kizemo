@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kizemo?tab=repositories"><img src="https://img.shields.io/badge/public_repos-14-141413?style=flat-square" alt="14 public repos"></a>
+  <a href="https://github.com/kizemo?tab=repositories"><img src="https://img.shields.io/badge/public_repos-15-141413?style=flat-square" alt="15 public repos"></a>
   <img src="https://img.shields.io/badge/since-2021--10-141413?style=flat-square" alt="since 2021-10">
   <img src="https://img.shields.io/badge/location-Shanghai-141413?style=flat-square" alt="Shanghai">
   <a href="https://pypi.org/project/media-to-doc/"><img src="https://img.shields.io/pypi/v/media-to-doc?style=flat-square&label=PyPI%20media_to_doc&color=d97757" alt="PyPI media_to_doc"></a>
@@ -30,7 +30,19 @@
   <a href="https://github.com/kizemo/alpha-file-manager"><img src="assets/card-afm.png" alt="alpha-file-manager 官方 logo 与真实界面截图" width="100%"></a>
 </p>
 
-### FIG.02 · [fluxing 火流猩输入法](https://github.com/kizemo/fluxing)
+### FIG.02 · [actlog 知行日志](https://github.com/kizemo/actlog)
+
+面向个人的桌面效能工具（**Flutter + Dart + SQLite**）：把「目标 — 计划 — 执行 — 复盘」落成可追溯的日常数据。
+
+- **日常计划 / 学习管理 / 心态管理共用同一套底层数据**：今日方格时间轴、学习资源库与收藏、8 维心态自评，最终汇进同一份复盘口径——同类工具多半只做其中一件事
+- 理论骨架：**《高绩效人士的五项管理》** + **彼得·德鲁克**（要事优先 / 聚焦贡献 / 掌握时间 / 有效决策 / MBO 目标本人撰写）+ **柯维七个习惯**，落成具体字段与校验
+- **本地优先**：无账号、不联网可用全部功能，记录级 `oplog` 增量同步，Windows 10/11 桌面端
+
+<p align="center">
+  <a href="https://github.com/kizemo/actlog"><img src="assets/card-actlog.png" alt="actlog 真实界面截图：今日页方格时间轴与右轨面板" width="100%"></a>
+</p>
+
+### FIG.03 · [fluxing 火流猩输入法](https://github.com/kizemo/fluxing)
 
 RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
@@ -42,7 +54,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
   <a href="https://github.com/kizemo/fluxing"><img src="assets/card-fluxing.png" alt="fluxing 官方 logo 与设置面板真实截图" width="100%"></a>
 </p>
 
-### FIG.03 · [weavepage 织页](https://github.com/kizemo/weavepage)
+### FIG.04 · [weavepage 织页](https://github.com/kizemo/weavepage)
 
 所见即所得的本地网页编辑器（**Tauri + Tiptap**）。
 
@@ -53,7 +65,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
   <a href="https://github.com/kizemo/weavepage"><img src="assets/card-weavepage.png" alt="weavepage 官方海报" width="100%"></a>
 </p>
 
-### FIG.04 · [media-to-doc](https://github.com/kizemo/media-to-doc)
+### FIG.05 · [media-to-doc](https://github.com/kizemo/media-to-doc)
 
 把本地音视频一键转化为带 AI 配图、可独立分发的 Markdown + HTML 讲义。
 
@@ -86,7 +98,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 这不是四件无关的事，是同一件事的**四次重演**：
 
-1. **桌面应用**（`alpha-file-manager`、`weavepage`）—— 操作系统那一层不顺手
+1. **桌面应用**（`alpha-file-manager`、`weavepage`、`actlog`）—— 操作系统那一层不顺手
 2. **Windows 原生**（`fluxing`）—— 输入法那一层不顺手
 3. **音视频流水线**（`media-to-doc`、`ad-cut`、`long-doc-processor`）—— 内容加工那一层不顺手
 4. **Agent Skills**（`sql-skill`、`evidence-skill`、`skill-forge`、`loop-engineering`）—— 让 AI 别再犯同样的错
@@ -97,11 +109,12 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 ## 仓库索引
 
-全部 14 个公开仓库（[查看全部 →](https://github.com/kizemo?tab=repositories)）：
+全部 15 个公开仓库（[查看全部 →](https://github.com/kizemo?tab=repositories)）：
 
 | 仓库 | 语言 | 一句话 |
 |---|---|---|
 | [alpha-file-manager](https://github.com/kizemo/alpha-file-manager) | TypeScript | 基于 Sigma File Manager 二次开发的开源文件管理器 |
+| [actlog](https://github.com/kizemo/actlog) | Dart | 以五项管理为骨架的个人效能桌面工具：日常计划 / 学习管理 / 心态管理同一套底层数据 |
 | [fluxing](https://github.com/kizemo/fluxing) | C++ | RIME 引擎的 Windows 原生前端 fork |
 | [weavepage](https://github.com/kizemo/weavepage) | TypeScript | 所见即所得的本地网页编辑器 |
 | [media-to-doc](https://github.com/kizemo/media-to-doc) | Python | 音视频一键转讲义 |
@@ -122,10 +135,10 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 | 维度 | 数据 |
 |---|---|
-| 公开仓库 | 14 个（本页精选呈现 4 个） |
-| 协议分布 | GPL-3.0 ×1 · MIT ×4 · NOASSERTION ×5 · 无声明 ×4 |
-| 语言谱 | TypeScript · Rust · C++ · Python · PowerShell · JavaScript · Shell · HTML |
-| 技术栈 | Tauri · Rust · Vue · React · Tiptap · RIME / weasel · WTL · TSF · Playwright · Edge CDP · MCP server · ffmpeg · faster-whisper · Ollama · SDXL · RapidOCR · Postgres FDW |
+| 公开仓库 | 15 个（本页精选呈现 5 个） |
+| 协议分布 | GPL-3.0 ×1 · MIT ×5 · NOASSERTION ×5 · 无声明 ×4 |
+| 语言谱 | TypeScript · Dart · Rust · C++ · Python · PowerShell · JavaScript · Shell · HTML |
+| 技术栈 | Tauri · Flutter · Dart · Rust · Vue · React · Tiptap · RIME / weasel · WTL · TSF · Playwright · Edge CDP · MCP server · ffmpeg · faster-whisper · Ollama · SDXL · RapidOCR · Postgres FDW |
 | 发布物 | 1 个 PyPI 包（`media_to_doc`）· 2 个 MCP server（`alpha-file-manager`、`media-to-doc`） |
 | 产出 | 2021-10 起持续产出 |
 
