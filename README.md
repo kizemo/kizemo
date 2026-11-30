@@ -18,7 +18,15 @@
 
 ## 精选项目
 
-### FIG.01 · [alpha-file-manager](https://github.com/kizemo/alpha-file-manager)
+### FIG.01 · [ecclaw](https://github.com/kizemo/ecclaw)
+
+电商专用 AI 桌面端（**Electron + TypeScript + React**，基于上游 OpenClaw 内核）。
+
+- **完整覆盖达笔（dabi-desktop）的电商工作台能力**：平台包协议、内嵌浏览器（标签分组 / 拖拽 / 历史 / 下载）、无限画布、文档预览
+- 模型接入**不设白名单**：任意 OpenAI / Anthropic 兼容端点、本地推理（Ollama / LM Studio / vLLM）
+- 27 个 MCP 工具、宿主写操作票据化护栏；在这套能力基线上持续补充新功能
+
+### FIG.02 · [alpha-file-manager](https://github.com/kizemo/alpha-file-manager)
 
 基于 Sigma File Manager 二次开发的开源文件管理器。
 
@@ -30,7 +38,7 @@
   <a href="https://github.com/kizemo/alpha-file-manager"><img src="assets/card-afm.png" alt="alpha-file-manager 官方 logo 与真实界面截图" width="100%"></a>
 </p>
 
-### FIG.02 · [actlog 知行日志](https://github.com/kizemo/actlog)
+### FIG.03 · [actlog 知行日志](https://github.com/kizemo/actlog)
 
 面向个人的桌面效能工具（**Flutter + Dart + SQLite**）：把「目标 — 计划 — 执行 — 复盘」落成可追溯的日常数据。
 
@@ -42,7 +50,7 @@
   <a href="https://github.com/kizemo/actlog"><img src="assets/card-actlog.png" alt="actlog 真实界面截图：今日页方格时间轴与右轨面板" width="100%"></a>
 </p>
 
-### FIG.03 · [fluxing 火流猩输入法](https://github.com/kizemo/fluxing)
+### FIG.04 · [fluxing 火流猩输入法](https://github.com/kizemo/fluxing)
 
 RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
@@ -54,7 +62,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
   <a href="https://github.com/kizemo/fluxing"><img src="assets/card-fluxing.png" alt="fluxing 官方 logo 与设置面板真实截图" width="100%"></a>
 </p>
 
-### FIG.04 · [weavepage 织页](https://github.com/kizemo/weavepage)
+### FIG.05 · [weavepage 织页](https://github.com/kizemo/weavepage)
 
 所见即所得的本地网页编辑器（**Tauri + Tiptap**）。
 
@@ -65,7 +73,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
   <a href="https://github.com/kizemo/weavepage"><img src="assets/card-weavepage.png" alt="weavepage 官方海报" width="100%"></a>
 </p>
 
-### FIG.05 · [media-to-doc](https://github.com/kizemo/media-to-doc)
+### FIG.06 · [media-to-doc](https://github.com/kizemo/media-to-doc)
 
 把本地音视频一键转化为带 AI 配图、可独立分发的 Markdown + HTML 讲义。
 
@@ -135,7 +143,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 | 维度 | 数据 |
 |---|---|
-| 公开仓库 | 15 个（本页精选呈现 5 个） |
+| 公开仓库 | 15 个（本页精选呈现 6 个） |
 | 协议分布 | GPL-3.0 ×1 · MIT ×5 · NOASSERTION ×5 · 无声明 ×4 |
 | 语言谱 | TypeScript · Dart · Rust · C++ · Python · PowerShell · JavaScript · Shell · HTML |
 | 技术栈 | Tauri · Flutter · Dart · Rust · Vue · React · Tiptap · RIME / weasel · WTL · TSF · Playwright · Edge CDP · MCP server · ffmpeg · faster-whisper · Ollama · SDXL · RapidOCR · Postgres FDW |
