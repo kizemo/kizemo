@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kizemo?tab=repositories"><img src="https://img.shields.io/badge/public_repos-15-141413?style=flat-square" alt="15 public repos"></a>
+  <a href="https://github.com/kizemo?tab=repositories"><img src="https://img.shields.io/badge/public_repos-23-141413?style=flat-square" alt="23 public repos"></a>
   <img src="https://img.shields.io/badge/since-2021--10-141413?style=flat-square" alt="since 2021-10">
   <img src="https://img.shields.io/badge/location-Shanghai-141413?style=flat-square" alt="Shanghai">
   <a href="https://pypi.org/project/media-to-doc/"><img src="https://img.shields.io/pypi/v/media-to-doc?style=flat-square&label=PyPI%20media_to_doc&color=d97757" alt="PyPI media_to_doc"></a>
@@ -85,6 +85,8 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
   <a href="https://github.com/kizemo/media-to-doc"><img src="assets/card-mtd.png" alt="media-to-doc 11 阶段流水线示意" width="100%"></a>
 </p>
 
+<sub>注：该 GitHub 仓库已移除（2026-11-30 核实 HTTP 404），PyPI 包入口保留；本精选条目是否整体撤下由维护者决定。</sub>
+
 ---
 
 ## Agent Skills
@@ -97,6 +99,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 | **evidence-skill** | Evidence BI 生产切换经验蒸馏：5 个 Critical Bug + nginx patch + postgres_fdw 跨库 | MIT |
 | **skill-forge** | 造 Skill 的元技能，6 阶段 audit→scope→bootstrap→forward→verify→materialize；确定性 + LLM 评分双门禁，SHA 基线竞态检查 | 未声明 |
 | **loop-engineering** | 把 Agent 持续运行当软件工程问题解：5 hook + 3 helper + 1 test + 1 README；危险操作必须人工拍板，冲突 fail-closed | Apache-2.0 |
+| **agentask-relay** | 无人值守接力装置：一句话起自推进会会话链；单写者锁 + CAS 只追加台账 + 四道验收闸门 + 人工检查点；MCode / Claude Code / Codex / OpenClaw / cc-haha 五运行时，装进任意 git 项目即用 | 未声明 |
 
 ---
 
@@ -109,7 +112,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 1. **桌面应用**（`alpha-file-manager`、`weavepage`、`actlog`）—— 操作系统那一层不顺手
 2. **Windows 原生**（`fluxing`）—— 输入法那一层不顺手
 3. **音视频流水线**（`media-to-doc`、`ad-cut`、`long-doc-processor`）—— 内容加工那一层不顺手
-4. **Agent Skills**（`sql-skill`、`evidence-skill`、`skill-forge`、`loop-engineering`）—— 让 AI 别再犯同样的错
+4. **Agent Skills**（`sql-skill`、`evidence-skill`、`skill-forge`、`loop-engineering`、`agentask-relay`）—— 让 AI 别再犯同样的错
 
 最后一条最特别：这些 skill 是把**生产事故**（nginx patch、postgres_fdw 跨库、postmortem）固化成**可机检的契约**。
 
@@ -117,7 +120,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 ## 仓库索引
 
-全部 15 个公开仓库（[查看全部 →](https://github.com/kizemo?tab=repositories)）：
+全部 23 个公开仓库（[查看全部 →](https://github.com/kizemo?tab=repositories)）：
 
 | 仓库 | 语言 | 一句话 |
 |---|---|---|
@@ -125,16 +128,24 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 | [actlog](https://github.com/kizemo/actlog) | Dart | 以五项管理为骨架的个人效能桌面工具：日常计划 / 学习管理 / 心态管理同一套底层数据 |
 | [fluxing](https://github.com/kizemo/fluxing) | C++ | RIME 引擎的 Windows 原生前端 fork |
 | [weavepage](https://github.com/kizemo/weavepage) | TypeScript | 所见即所得的本地网页编辑器 |
-| [media-to-doc](https://github.com/kizemo/media-to-doc) | Python | 音视频一键转讲义 |
+| [ecclaw](https://github.com/kizemo/ecclaw) | JavaScript | 电商专用 AI 桌面端（基于上游 OpenClaw 内核） |
+| [agentask-relay](https://github.com/kizemo/agentask-relay) | PowerShell | 无人值守接力装置：一句话起自推进会话链，单写者锁 + CAS 只追加台账 + 验收闸门，五运行时 |
 | [sql-skill](https://github.com/kizemo/sql-skill) | HTML | 企业 PostgreSQL 视角的通用 SQL 专业度 Skill |
 | [evidence-skill](https://github.com/kizemo/evidence-skill) | — | Evidence BI 生产切换经验蒸馏 |
 | [skill-forge](https://github.com/kizemo/skill-forge) | Python | 六阶段元技能 |
+| [skill-ecommercial](https://github.com/kizemo/skill-ecommercial) | Python | 电商运营 Agent Skills 技能库（战略 / 选品 / 流量 / 转化 / 客户 / 大促 / 数据 / 合规） |
 | [long-doc-processor](https://github.com/kizemo/long-doc-processor) | Python | 异构输入转可独立打开的 HTML 讲义（30 条规约可机检 · 531 tests passed） |
 | [ad-cut](https://github.com/kizemo/ad-cut) | Python | 剪掉课程录像里的赞助口播 |
-| [loop-engineering](https://github.com/kizemo/loop-engineering) | Shell | 把 Agent 持续运行当软件工程问题解 |
+| [cpp-handbook](https://github.com/kizemo/cpp-handbook) | Python | 给 AI 编程助手的 C++ 知识手册：15 章 + 500 条 Core Guidelines 规则可核验 + 确定性检索路由 |
 | [shgb-keepalive](https://github.com/kizemo/shgb-keepalive) | JavaScript | Playwright + Edge CDP |
-| [focus-sync](https://github.com/kizemo/focus-sync) | PowerShell | Sigma File Manager 插件 |
-| [media-to-doc-ui](https://github.com/kizemo/media-to-doc-ui) | Rust | Tauri 2 桌面外壳 |
+| [focus-sync](https://github.com/kizemo/focus-sync) | — | Alpha File Manager 官方扩展：全局焦点同步（Listary 风格） |
+| [sfm-git-extension](https://github.com/kizemo/sfm-git-extension) | JavaScript | Alpha File Manager 的 Git 工具扩展 |
+| [sfm-marketplace](https://github.com/kizemo/sfm-marketplace) | — | Alpha File Manager 自托管扩展市场注册表 |
+| [flowmind](https://github.com/kizemo/flowmind) | — | （暂无描述） |
+| [awesome-free-apps](https://github.com/kizemo/awesome-free-apps) | JavaScript | 免费应用精选清单（fork 自 Axorax/awesome-free-apps） |
+| [awesome-windows](https://github.com/kizemo/awesome-windows) | — | Windows 应用与工具精选清单（fork 自 thechampagne/awesome-windows） |
+| [awesome-tauri-apps](https://github.com/kizemo/awesome-tauri-apps) | — | Tauri 桌面/移动应用精选清单（fork 自 chrysler-stone/awesome-tauri-apps） |
+| [winget-pkgs](https://github.com/kizemo/winget-pkgs) | — | Microsoft winget 社区包清单仓库（fork 自 microsoft/winget-pkgs） |
 | [kizemo](https://github.com/kizemo/kizemo) | — | 本仓库（主页） |
 
 ---
@@ -143,9 +154,9 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 | 维度 | 数据 |
 |---|---|
-| 公开仓库 | 15 个（本页精选呈现 6 个） |
-| 协议分布 | GPL-3.0 ×1 · MIT ×5 · NOASSERTION ×5 · 无声明 ×4 |
-| 语言谱 | TypeScript · Dart · Rust · C++ · Python · PowerShell · JavaScript · Shell · HTML |
+| 公开仓库 | 23 个（本页精选呈现 6 个） |
+| 协议分布 | GPL-3.0 ×2 · MIT ×3 · CC0-1.0 ×1 · 其他 ×4 · 无声明 ×13（GitHub API 口径，2026-11-30） |
+| 语言谱 | TypeScript · Dart · C++ · Python · PowerShell · JavaScript · HTML |
 | 技术栈 | Tauri · Flutter · Dart · Rust · Vue · React · Tiptap · RIME / weasel · WTL · TSF · Playwright · Edge CDP · MCP server · ffmpeg · faster-whisper · Ollama · SDXL · RapidOCR · Postgres FDW |
 | 发布物 | 1 个 PyPI 包（`media_to_doc`）· 2 个 MCP server（`alpha-file-manager`、`media-to-doc`） |
 | 产出 | 2021-10 起持续产出 |
