@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kizemo?tab=repositories"><img src="https://img.shields.io/badge/public_repos-23-141413?style=flat-square" alt="23 public repos"></a>
+  <a href="https://github.com/kizemo?tab=repositories"><img src="https://img.shields.io/badge/public_repos-24-141413?style=flat-square" alt="24 public repos"></a>
   <img src="https://img.shields.io/badge/since-2021--10-141413?style=flat-square" alt="since 2021-10">
   <img src="https://img.shields.io/badge/location-Shanghai-141413?style=flat-square" alt="Shanghai">
   <a href="https://pypi.org/project/media-to-doc/"><img src="https://img.shields.io/pypi/v/media-to-doc?style=flat-square&label=PyPI%20media_to_doc&color=d97757" alt="PyPI media_to_doc"></a>
@@ -50,7 +50,18 @@
   <a href="https://github.com/kizemo/actlog"><img src="assets/card-actlog.png" alt="actlog 真实界面截图：今日页方格时间轴与右轨面板" width="100%"></a>
 </p>
 
-### FIG.04 · [fluxing 火流猩输入法](https://github.com/kizemo/fluxing)
+### FIG.04 · [weavepage 织页](https://github.com/kizemo/weavepage)
+
+所见即所得的本地网页编辑器（**Tauri + Tiptap**）。
+
+- 打开任意 HTML 即呈现完整 CSS 与 JS 效果——编辑界面即最终效果
+- 完全离线，205 MB 双击即装
+
+<p align="center">
+  <a href="https://github.com/kizemo/weavepage"><img src="assets/card-weavepage.png" alt="weavepage 官方海报" width="100%"></a>
+</p>
+
+### FIG.05 · [fluxing 火流猩输入法](https://github.com/kizemo/fluxing)
 
 RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
@@ -62,18 +73,19 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
   <a href="https://github.com/kizemo/fluxing"><img src="assets/card-fluxing.png" alt="fluxing 官方 logo 与设置面板真实截图" width="100%"></a>
 </p>
 
-### FIG.05 · [weavepage 织页](https://github.com/kizemo/weavepage)
+### FIG.06 · [sginput_purify 搜狗输入法净化工具](https://github.com/kizemo/sginput_purify)
 
-所见即所得的本地网页编辑器（**Tauri + Tiptap**）。
+把搜狗输入法附带的广告与推广组件移进隔离区的 Windows 单文件工具（**C# / .NET Framework 4.x**，MIT）。
 
-- 打开任意 HTML 即呈现完整 CSS 与 JS 效果——编辑界面即最终效果
-- 完全离线，205 MB 双击即装
+- 隔离不删除：文件只搬不删，清单记录原位置，`restore` 一键原样搬回
+- 三档力度 + 逐项勾选，`--dry-run` 先演后动；输入核心任何档位都不碰
+- 单文件 66 KB，无需安装，双击自动请求管理员权限
 
 <p align="center">
-  <a href="https://github.com/kizemo/weavepage"><img src="assets/card-weavepage.png" alt="weavepage 官方海报" width="100%"></a>
+  <a href="https://github.com/kizemo/sginput_purify"><img src="assets/card-sginput.jpg" alt="sginput_purify 真实扫描输出：组件清单与判定" width="100%"></a>
 </p>
 
-### FIG.06 · [media-to-doc](https://github.com/kizemo/media-to-doc)
+### FIG.07 · [media-to-doc](https://github.com/kizemo/media-to-doc)
 
 把本地音视频一键转化为带 AI 配图、可独立分发的 Markdown + HTML 讲义。
 
@@ -110,7 +122,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 这不是四件无关的事，是同一件事的**四次重演**：
 
 1. **桌面应用**（`alpha-file-manager`、`weavepage`、`actlog`）—— 操作系统那一层不顺手
-2. **Windows 原生**（`fluxing`）—— 输入法那一层不顺手
+2. **Windows 原生**（`fluxing`、`sginput_purify`）—— 输入法那一层不顺手
 3. **音视频流水线**（`media-to-doc`、`ad-cut`、`long-doc-processor`）—— 内容加工那一层不顺手
 4. **Agent Skills**（`sql-skill`、`evidence-skill`、`skill-forge`、`loop-engineering`、`agentask-relay`）—— 让 AI 别再犯同样的错
 
@@ -120,7 +132,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 ## 仓库索引
 
-全部 23 个公开仓库（[查看全部 →](https://github.com/kizemo?tab=repositories)）：
+全部 24 个公开仓库（[查看全部 →](https://github.com/kizemo?tab=repositories)）：
 
 | 仓库 | 语言 | 一句话 |
 |---|---|---|
@@ -129,6 +141,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 | [fluxing](https://github.com/kizemo/fluxing) | C++ | RIME 引擎的 Windows 原生前端 fork |
 | [weavepage](https://github.com/kizemo/weavepage) | TypeScript | 所见即所得的本地网页编辑器 |
 | [ecclaw](https://github.com/kizemo/ecclaw) | JavaScript | 电商专用 AI 桌面端（基于上游 OpenClaw 内核） |
+| [sginput_purify](https://github.com/kizemo/sginput_purify) | C# | 搜狗输入法附带广告与推广组件的隔离净化工具，可一键还原 |
 | [agentask-relay](https://github.com/kizemo/agentask-relay) | PowerShell | 无人值守接力装置：一句话起自推进会话链，单写者锁 + CAS 只追加台账 + 验收闸门，五运行时 |
 | [sql-skill](https://github.com/kizemo/sql-skill) | HTML | 企业 PostgreSQL 视角的通用 SQL 专业度 Skill |
 | [evidence-skill](https://github.com/kizemo/evidence-skill) | — | Evidence BI 生产切换经验蒸馏 |
@@ -154,10 +167,10 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 | 维度 | 数据 |
 |---|---|
-| 公开仓库 | 23 个（本页精选呈现 6 个） |
-| 协议分布 | GPL-3.0 ×2 · MIT ×3 · CC0-1.0 ×1 · 其他 ×4 · 无声明 ×13（GitHub API 口径，2026-11-30） |
-| 语言谱 | TypeScript · Dart · C++ · Python · PowerShell · JavaScript · HTML |
-| 技术栈 | Tauri · Flutter · Dart · Rust · Vue · React · Tiptap · RIME / weasel · WTL · TSF · Playwright · Edge CDP · MCP server · ffmpeg · faster-whisper · Ollama · SDXL · RapidOCR · Postgres FDW |
+| 公开仓库 | 24 个（本页精选呈现 7 个） |
+| 协议分布 | GPL-3.0 ×2 · MIT ×4 · CC0-1.0 ×1 · 其他 ×4 · 无声明 ×13（GitHub API 口径，2026-12-02） |
+| 语言谱 | TypeScript · Dart · C++ · C# · Python · PowerShell · JavaScript · HTML |
+| 技术栈 | Tauri · Flutter · Dart · Rust · Vue · React · Tiptap · RIME / weasel · WTL · TSF · .NET Framework · Playwright · Edge CDP · MCP server · ffmpeg · faster-whisper · Ollama · SDXL · RapidOCR · Postgres FDW |
 | 发布物 | 1 个 PyPI 包（`media_to_doc`）· 2 个 MCP server（`alpha-file-manager`、`media-to-doc`） |
 | 产出 | 2021-10 起持续产出 |
 
