@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/kizemo/kizemo"><img src="assets/banner.png" alt="kizemo — 把不顺手的部分，做成能交付的工具。上海 · 桌面应用 · Windows 原生 · Agent Skills · 本地优先 / 规则可机检 / 问题可复现" width="100%"></a>
+  <a href="https://github.com/kizemo/kizemo"><img src="assets/banner.jpg" alt="kizemo — 精益求精，做完美交付的工具。SHANGHAI · TOOLS &amp; AGENT SKILLS。桌面应用 · Windows 原生 · Agent Skills —— 本地优先 / 规则可机检 / 问题可复现。public repos 24 · since 2021-10 · location Shanghai · PyPI media_to_doc v1.3.0 · MCP servers 2。github.com/kizemo" width="100%"></a>
 </p>
 
 <p align="center">
