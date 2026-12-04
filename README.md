@@ -83,7 +83,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 - v1.6.0 起提供图形界面：体检 / 净化 / 自检 / 恢复 四页，与命令行共用同一套引擎
 
 <p align="center">
-  <a href="https://github.com/kizemo/sginput_purify"><img src="assets/card-sginput.png" alt="sginput_purify 真实界面截图：净化页处置清单与执行日志" width="100%"></a>
+  <a href="https://github.com/kizemo/sginput_purify"><img src="assets/card-sginput.jpg" alt="sginput_purify 真实界面截图：净化页处置清单与执行日志" width="100%"></a>
 </p>
 
 ### FIG.07 · [media-to-doc](https://github.com/kizemo/media-to-doc)
