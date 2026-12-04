@@ -58,7 +58,7 @@
 - 完全离线，205 MB 双击即装
 
 <p align="center">
-  <a href="https://github.com/kizemo/weavepage"><img src="assets/card-weavepage.png" alt="weavepage 官方海报" width="100%"></a>
+  <a href="https://github.com/kizemo/weavepage"><img src="assets/card-weavepage.jpg" alt="weavepage 官方海报" width="100%"></a>
 </p>
 
 ### FIG.05 · [fluxing 火流猩输入法](https://github.com/kizemo/fluxing)
