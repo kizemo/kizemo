@@ -35,7 +35,7 @@
 - 内置 **MCP server**，文件操作可以直接交给 Agent
 
 <p align="center">
-  <a href="https://github.com/kizemo/alpha-file-manager"><img src="assets/card-afm.png" alt="alpha-file-manager 官方 logo 与真实界面截图" width="100%"></a>
+  <a href="https://github.com/kizemo/alpha-file-manager"><img src="assets/card-afm.jpg" alt="alpha-file-manager 官方 logo 与真实界面截图" width="100%"></a>
 </p>
 
 ### FIG.03 · [actlog 知行日志](https://github.com/kizemo/actlog)
