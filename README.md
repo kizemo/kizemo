@@ -79,10 +79,11 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 - 隔离不删除：文件只搬不删，清单记录原位置，`restore` 一键原样搬回
 - 三档力度 + 逐项勾选，`--dry-run` 先演后动；输入核心任何档位都不碰
-- 单文件 66 KB，无需安装，双击自动请求管理员权限
+- 单文件 145 KB，无需安装，双击自动请求管理员权限
+- v1.6.0 起提供图形界面：体检 / 净化 / 自检 / 恢复 四页，与命令行共用同一套引擎
 
 <p align="center">
-  <a href="https://github.com/kizemo/sginput_purify"><img src="assets/card-sginput.jpg" alt="sginput_purify 真实扫描输出：组件清单与判定" width="100%"></a>
+  <a href="https://github.com/kizemo/sginput_purify"><img src="assets/card-sginput.png" alt="sginput_purify 真实界面截图：净化页处置清单与执行日志" width="100%"></a>
 </p>
 
 ### FIG.07 · [media-to-doc](https://github.com/kizemo/media-to-doc)
