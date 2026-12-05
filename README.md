@@ -55,7 +55,7 @@
 - **本地优先**：无账号、不联网可用全部功能，记录级 `oplog` 增量同步，Windows 10/11 桌面端
 
 <p align="center">
-  <a href="https://github.com/kizemo/actlog"><img src="assets/actlog-hero-zh.jpg" alt="actlog 真实界面截图：今日页方格时间轴与右轨面板" width="100%"></a>
+  <a href="https://github.com/kizemo/actlog"><img src="https://github.com/kizemo/actlog/raw/main/docs/assets/actlog-hero-zh.jpg" alt="actlog 真实界面截图：今日页方格时间轴与右轨面板" width="100%"></a>
 </p>
 
 ### FIG.04 · [weavepage 织页](https://github.com/kizemo/weavepage)
