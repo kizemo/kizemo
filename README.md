@@ -20,11 +20,19 @@
 
 ### FIG.01 · [ecclaw](https://github.com/kizemo/ecclaw)
 
-电商专用 AI 桌面端（**Electron + TypeScript + React**，基于上游 OpenClaw 内核）。
+**装在你自己电脑上的电商 AI 桌面端**（**Electron + TypeScript + React**，基于上游 OpenClaw 内核，原版未改一行）。
 
-- **完整覆盖达笔（dabi-desktop）的电商工作台能力**：平台包协议、内嵌浏览器（标签分组 / 拖拽 / 历史 / 下载）、无限画布、文档预览
-- 模型接入**不设白名单**：任意 OpenAI / Anthropic 兼容端点、本地推理（Ollama / LM Studio / vLLM）
+盯竞品、拆报价、出日报，一气呵成 —— 内嵌浏览器 + 无限画布 + 淘宝 / 1688 / 抖音技能包，装上就知道怎么干电商。
+
+- **真能干活**：AI 自己开网页、翻商品页、读报价单表格，把结论摊成一张能拖着看的画布，再存回文件库；从「看十个竞品」到「出一张对比表」一个窗口走完
+- **敢让它干**：写操作一律先开票据（要做什么、对哪个站点、什么范围），点同意才执行；拒绝 / 超时 / 执行报错分成三种终态落盘，可回放
+- **全是你的**：模型接入**不设白名单**（任意 OpenAI / Anthropic 兼容端点、本地推理 Ollama / LM Studio / vLLM），数据落本机，不做账号 / 计费 / 遥测
+- **能力覆盖达笔（dabi-desktop）的电商工作台**：平台包协议、内嵌浏览器（标签分组 / 拖拽 / 历史 / 下载）、无限画布、文档预览、远程包仓库灰度发布
 - 27 个 MCP 工具、宿主写操作票据化护栏；在这套能力基线上持续补充新功能
+
+<p align="center">
+  <a href="https://github.com/kizemo/ecclaw"><img src="assets/card-ecclaw.png" alt="ecclaw 宣传卡：盯竞品、拆报价、出日报，一气呵成 —— 内嵌浏览器 + 无限画布 + 淘宝 / 1688 / 抖音技能包" width="100%"></a>
+</p>
 
 ### FIG.02 · [alpha-file-manager](https://github.com/kizemo/alpha-file-manager)
 
@@ -141,7 +149,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 | [actlog](https://github.com/kizemo/actlog) | Dart | 以五项管理为骨架的个人效能桌面工具：日常计划 / 学习管理 / 心态管理同一套底层数据 |
 | [fluxing](https://github.com/kizemo/fluxing) | C++ | RIME 引擎的 Windows 原生前端 fork |
 | [weavepage](https://github.com/kizemo/weavepage) | TypeScript | 所见即所得的本地网页编辑器 |
-| [ecclaw](https://github.com/kizemo/ecclaw) | JavaScript | 电商专用 AI 桌面端（基于上游 OpenClaw 内核） |
+| [ecclaw](https://github.com/kizemo/ecclaw) | JavaScript | 装在你自己电脑上的电商 AI 桌面端：浏览器 + 无限画布 + 技能包，AI 替你干活且每步可查 |
 | [sginput_purify](https://github.com/kizemo/sginput_purify) | C# | 搜狗输入法附带广告与推广组件的隔离净化工具，可一键还原 |
 | [agentask-relay](https://github.com/kizemo/agentask-relay) | PowerShell | 无人值守接力装置：一句话起自推进会话链，单写者锁 + CAS 只追加台账 + 验收闸门，五运行时 |
 | [sql-skill](https://github.com/kizemo/sql-skill) | HTML | 企业 PostgreSQL 视角的通用 SQL 专业度 Skill |
