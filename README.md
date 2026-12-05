@@ -31,7 +31,7 @@
 - 27 个 MCP 工具、宿主写操作票据化护栏；在这套能力基线上持续补充新功能
 
 <p align="center">
-  <a href="https://github.com/kizemo/ecclaw"><img src="assets/card-ecclaw.png" alt="ecclaw 宣传卡：盯竞品、拆报价、出日报，一气呵成 —— 内嵌浏览器 + 无限画布 + 淘宝 / 1688 / 抖音技能包" width="100%"></a>
+  <a href="https://github.com/kizemo/ecclaw"><img src="assets/card-ecclaw-v2.png" alt="ecclaw 宣传卡：盯竞品、拆报价、出日报，一气呵成 —— 内嵌浏览器 + 无限画布 + 淘宝 / 1688 / 抖音技能包" width="100%"></a>
 </p>
 
 ### FIG.02 · [alpha-file-manager](https://github.com/kizemo/alpha-file-manager)
