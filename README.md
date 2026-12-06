@@ -69,7 +69,20 @@
   <a href="https://github.com/kizemo/weavepage"><img src="assets/card-weavepage.jpg" alt="weavepage 官方海报" width="100%"></a>
 </p>
 
-### FIG.05 · [fluxing 火流猩输入法](https://github.com/kizemo/fluxing)
+### FIG.05 · [fluxphrase](https://github.com/kizemo/fluxphrase)
+
+Windows 托盘高频短语快捷工具（**C++ / Win32**，MIT）：常驻托盘，`Alt` + `.` 唤出面板，回车把短语送回原窗口。
+
+- **短语即文件**：全部内容存成一个可读 YAML（`phrases.yaml`），`--import` / `--export` 一行命令搬库，备份与迁移不用求人
+- **光标落回原处**：记住你从哪个窗口过来，剪贴板粘贴（默认）或逐字输入两种上屏方式，用完剪贴板原样还原
+- **真原生**：直写 Win32，无 Electron、无内嵌浏览器、无需额外运行时；双语界面（简中 / English），随 Windows 显示语言自动切换
+- **装完即用**：NSIS 安装包，装机自动登记卸载项；可选开机启动（写当前用户启动项，免管理员）
+
+<p align="center">
+  <a href="https://github.com/kizemo/fluxphrase"><img src="assets/card-fluxphrase.jpg" alt="FluxPhrase 宣传海报：同一句话，不必打第二遍 —— Windows 托盘高频短语快捷工具" width="100%"></a>
+</p>
+
+### FIG.06 · [fluxing 火流猩输入法](https://github.com/kizemo/fluxing)
 
 RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
@@ -81,7 +94,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
   <a href="https://github.com/kizemo/fluxing"><img src="assets/card-fluxing.png" alt="fluxing 官方 logo 与设置面板真实截图" width="100%"></a>
 </p>
 
-### FIG.06 · [sginput_purify 搜狗输入法净化工具](https://github.com/kizemo/sginput_purify)
+### FIG.07 · [sginput_purify 搜狗输入法净化工具](https://github.com/kizemo/sginput_purify)
 
 把搜狗输入法附带的广告与推广组件移进隔离区的 Windows 单文件工具（**C# / .NET Framework 4.x**，MIT）。
 
@@ -94,7 +107,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
   <a href="https://github.com/kizemo/sginput_purify"><img src="assets/card-sginput.jpg" alt="sginput_purify 真实界面截图：净化页处置清单与执行日志" width="100%"></a>
 </p>
 
-### FIG.07 · [ClipPicker 拾片人](https://github.com/kizemo/ClipPicker)
+### FIG.08 · [ClipPicker 拾片人](https://github.com/kizemo/ClipPicker)
 
 浏览器扩展：把网页里正在播的视频**原样存成一个能离线播放的 MP4**（**Chrome / Edge 扩展 · Manifest V3**，MIT）。
 
@@ -107,7 +120,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 <p align="center">
   <a href="https://github.com/kizemo/ClipPicker"><img src="assets/card-clippicker.jpg" alt="ClipPicker 宣传卡：拾片人 ClipPicker，浏览器扩展，把网页里正在播的视频原样存成 MP4" width="100%"></a>
 </p>
-### FIG.08 · [media-to-doc](https://github.com/kizemo/media-to-doc)
+### FIG.09 · [media-to-doc](https://github.com/kizemo/media-to-doc)
 
 把本地音视频一键转化为带 AI 配图、可独立分发的 Markdown + HTML 讲义。
 
@@ -178,7 +191,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 | [sfm-git-extension](https://github.com/kizemo/sfm-git-extension) | JavaScript | Alpha File Manager 的 Git 工具扩展 |
 | [sfm-marketplace](https://github.com/kizemo/sfm-marketplace) | — | Alpha File Manager 自托管扩展市场注册表 |
 | [flowmind](https://github.com/kizemo/flowmind) | — | （暂无描述） |
-| [fluxphrase](https://github.com/kizemo/fluxphrase) | C++ | （暂无描述） |
+| [fluxphrase](https://github.com/kizemo/fluxphrase) | C++ | Windows 托盘高频短语快捷工具：Alt + . 唤出面板，回车把短语送回原窗口 |
 | [awesome-free-apps](https://github.com/kizemo/awesome-free-apps) | JavaScript | 免费应用精选清单（fork 自 Axorax/awesome-free-apps） |
 | [awesome-windows](https://github.com/kizemo/awesome-windows) | — | Windows 应用与工具精选清单（fork 自 thechampagne/awesome-windows） |
 | [awesome-tauri-apps](https://github.com/kizemo/awesome-tauri-apps) | — | Tauri 桌面/移动应用精选清单（fork 自 chrysler-stone/awesome-tauri-apps） |
@@ -191,7 +204,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 | 维度 | 数据 |
 |---|---|
-| 公开仓库 | 26 个（本页精选呈现 8 个） |
+| 公开仓库 | 26 个（本页精选呈现 9 个） |
 | 协议分布 | GPL-3.0 ×2 · MIT ×6 · CC0-1.0 ×1 · 其他 ×4 · 无声明 ×13（GitHub API 口径，2026-12-07） |
 | 语言谱 | TypeScript · Dart · C++ · C# · Python · PowerShell · JavaScript · HTML |
 | 技术栈 | Tauri · Flutter · Dart · Rust · Vue · React · Tiptap · RIME / weasel · WTL · TSF · .NET Framework · Playwright · Edge CDP · MCP server · ffmpeg · faster-whisper · Ollama · SDXL · RapidOCR · Postgres FDW |
