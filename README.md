@@ -107,7 +107,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
   <a href="https://github.com/kizemo/sginput_purify"><img src="assets/card-sginput.jpg" alt="sginput_purify 真实界面截图：净化页处置清单与执行日志" width="100%"></a>
 </p>
 
-### FIG.08 · [ClipPicker 拾片人](https://github.com/kizemo/ClipPicker)
+### FIG.08 · [FluxVideoDL](https://github.com/kizemo/FluxVideoDL)
 
 浏览器扩展：把网页里正在播的视频**原样存成一个能离线播放的 MP4**（**Chrome / Edge 扩展 · Manifest V3**，MIT）。
 
@@ -118,7 +118,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 - 合规前提：只用于个人离线学习 / 离线复习**自己有权观看**的内容，不绕付费墙、不碰 DRM
 
 <p align="center">
-  <a href="https://github.com/kizemo/ClipPicker"><img src="assets/card-clippicker.jpg" alt="ClipPicker 宣传卡：拾片人 ClipPicker，浏览器扩展，把网页里正在播的视频原样存成 MP4" width="100%"></a>
+  <a href="https://github.com/kizemo/FluxVideoDL"><img src="assets/card-fluxvideodl.jpg" alt="FluxVideoDL 宣传卡：浏览器扩展，把网页里正在播的视频原样存成 MP4" width="100%"></a>
 </p>
 ### FIG.09 · [media-to-doc](https://github.com/kizemo/media-to-doc)
 
@@ -158,7 +158,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 1. **桌面应用**（`alpha-file-manager`、`weavepage`、`actlog`）—— 操作系统那一层不顺手
 2. **Windows 原生**（`fluxing`、`sginput_purify`）—— 输入法那一层不顺手
-3. **音视频流水线**（`media-to-doc`、`ad-cut`、`long-doc-processor`、`ClipPicker`）—— 内容加工那一层不顺手
+3. **音视频流水线**（`media-to-doc`、`ad-cut`、`long-doc-processor`、`FluxVideoDL`）—— 内容加工那一层不顺手
 4. **Agent Skills**（`sql-skill`、`evidence-skill`、`skill-forge`、`loop-engineering`、`agentask-relay`）—— 让 AI 别再犯同样的错
 
 最后一条最特别：这些 skill 是把**生产事故**（nginx patch、postgres_fdw 跨库、postmortem）固化成**可机检的契约**。
@@ -177,7 +177,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 | [weavepage](https://github.com/kizemo/weavepage) | TypeScript | 所见即所得的本地网页编辑器 |
 | [ecclaw](https://github.com/kizemo/ecclaw) | JavaScript | 装在你自己电脑上的电商 AI 桌面端：浏览器 + 无限画布 + 技能包，AI 替你干活且每步可查 |
 | [sginput_purify](https://github.com/kizemo/sginput_purify) | C# | 搜狗输入法附带广告与推广组件的隔离净化工具，可一键还原 |
-| [ClipPicker](https://github.com/kizemo/ClipPicker) | JavaScript | 拾片人：浏览器扩展，把网页里正在播的视频原样存成能离线播放的 MP4（MV3 · MIT） |
+| [FluxVideoDL](https://github.com/kizemo/FluxVideoDL) | JavaScript | 浏览器扩展，把网页里正在播的视频原样存成能离线播放的 MP4（MV3 · MIT） |
 | [agentask-relay](https://github.com/kizemo/agentask-relay) | PowerShell | 无人值守接力装置：一句话起自推进会话链，单写者锁 + CAS 只追加台账 + 验收闸门，五运行时 |
 | [sql-skill](https://github.com/kizemo/sql-skill) | HTML | 企业 PostgreSQL 视角的通用 SQL 专业度 Skill |
 | [evidence-skill](https://github.com/kizemo/evidence-skill) | — | Evidence BI 生产切换经验蒸馏 |
@@ -208,7 +208,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 | 协议分布 | GPL-3.0 ×2 · MIT ×6 · CC0-1.0 ×1 · 其他 ×4 · 无声明 ×13（GitHub API 口径，2026-12-07） |
 | 语言谱 | TypeScript · Dart · C++ · C# · Python · PowerShell · JavaScript · HTML |
 | 技术栈 | Tauri · Flutter · Dart · Rust · Vue · React · Tiptap · RIME / weasel · WTL · TSF · .NET Framework · Playwright · Edge CDP · MCP server · ffmpeg · faster-whisper · Ollama · SDXL · RapidOCR · Postgres FDW |
-| 发布物 | 1 个 PyPI 包（`media_to_doc`）· 2 个 MCP server（`alpha-file-manager`、`media-to-doc`）· 1 个浏览器扩展（`ClipPicker`） |
+| 发布物 | 1 个 PyPI 包（`media_to_doc`）· 2 个 MCP server（`alpha-file-manager`、`media-to-doc`）· 1 个浏览器扩展（`FluxVideoDL`） |
 | 产出 | 2021-10 起持续产出 |
 
 <p align="center">
