@@ -111,6 +111,10 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 浏览器扩展：把网页里正在播的视频**原样存成一个能离线播放的 MP4**（**Chrome / Edge 扩展 · Manifest V3**，MIT）。
 
+<p align="center">
+  <a href="https://github.com/kizemo/FluxVideoDL"><img src="assets/poster-fluxvideodl.jpg" alt="FluxVideoDL 宣传海报：网页能播的视频，原样存成 MP4 —— 浏览器扩展面板真实界面" width="100%"></a>
+</p>
+
 - **不重编码**：抓的是浏览器自己解出来的明文分片，合成后是标准双轨 MP4（H.264 + AAC），原样搬运，画质不打折
 - **不绑定某个网站**：抓的是浏览器的播放机制（走 MSE 的碎片化 MP4），跟站点无关，控制台一行命令 3 秒自查能不能用
 - **老实说抓全了没**：面板实时显示视频轨 / 音频轨的「覆盖 / 缺口」，缺哪段一键补抓，不拿「下载完成」糊弄
