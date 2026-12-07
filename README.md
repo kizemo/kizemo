@@ -109,14 +109,15 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 ### FIG.08 · [FluxVideoDL](https://github.com/kizemo/FluxVideoDL)
 
-浏览器扩展：把网页里正在播的视频**原样存成一个能离线播放的 MP4**（**Chrome / Edge 扩展 · Manifest V3**，MIT）。
+浏览器扩展：把网页里正在播的视频**原样存成一个能离线播放的 MP4**，连 YouTube 这种「视频 MP4 + 音频 WebM」的混合封装也能存（**Chrome / Edge 扩展 · Manifest V3**，MIT）。
 
 <p align="center">
   <a href="https://github.com/kizemo/FluxVideoDL"><img src="assets/poster-fluxvideodl.jpg" alt="FluxVideoDL 宣传海报：网页能播的视频，原样存成 MP4 —— 浏览器扩展面板真实界面" width="100%"></a>
 </p>
 
-- **不重编码**：抓的是浏览器自己解出来的明文分片，合成后是标准双轨 MP4（H.264 + AAC），原样搬运，画质不打折
-- **不绑定某个网站**：抓的是浏览器的播放机制（走 MSE 的碎片化 MP4），跟站点无关，控制台一行命令 3 秒自查能不能用
+- **不重编码**：抓的是浏览器自己解出来的明文分片，合成后是标准双轨 MP4（常见 H.264 + AAC），原样搬运，画质不打折
+- **YouTube 也能存**（v1.5.1 起）：YouTube 是混合封装——视频轨 MP4、音频轨 WebM/Opus，插件把 Opus 包原样搬进 MP4 的壳再与视频合轨；「加速抓全片」在这种封装下同样能用
+- **不绑定某个网站**：抓的是浏览器的播放机制（走 MSE 的视频轨），跟站点无关，控制台一行命令 3 秒自查能不能用
 - **老实说抓全了没**：面板实时显示视频轨 / 音频轨的「覆盖 / 缺口」，缺哪段一键补抓，不拿「下载完成」糊弄
 - **全程在你电脑上**：碎片在本地收、本地合轨、落地成本地文件；扩展代码里没有出网调用
 - 合规前提：只用于个人离线学习 / 离线复习**自己有权观看**的内容，不绕付费墙、不碰 DRM
@@ -181,7 +182,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 | [weavepage](https://github.com/kizemo/weavepage) | TypeScript | 所见即所得的本地网页编辑器 |
 | [ecclaw](https://github.com/kizemo/ecclaw) | JavaScript | 装在你自己电脑上的电商 AI 桌面端：浏览器 + 无限画布 + 技能包，AI 替你干活且每步可查 |
 | [sginput_purify](https://github.com/kizemo/sginput_purify) | C# | 搜狗输入法附带广告与推广组件的隔离净化工具，可一键还原 |
-| [FluxVideoDL](https://github.com/kizemo/FluxVideoDL) | JavaScript | 浏览器扩展，把网页里正在播的视频原样存成能离线播放的 MP4（MV3 · MIT） |
+| [FluxVideoDL](https://github.com/kizemo/FluxVideoDL) | JavaScript | 浏览器扩展，把网页里正在播的视频原样存成能离线播放的 MP4，支持 YouTube 混合封装（MV3 · MIT） |
 | [agentask-relay](https://github.com/kizemo/agentask-relay) | PowerShell | 无人值守接力装置：一句话起自推进会话链，单写者锁 + CAS 只追加台账 + 验收闸门，五运行时 |
 | [sql-skill](https://github.com/kizemo/sql-skill) | HTML | 企业 PostgreSQL 视角的通用 SQL 专业度 Skill |
 | [evidence-skill](https://github.com/kizemo/evidence-skill) | — | Evidence BI 生产切换经验蒸馏 |
