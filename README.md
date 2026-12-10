@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kizemo?tab=repositories"><img src="https://img.shields.io/badge/public_repos-26-141413?style=flat-square" alt="26 public repos"></a>
+  <a href="https://github.com/kizemo?tab=repositories"><img src="https://img.shields.io/badge/public_repos-27-141413?style=flat-square" alt="26 public repos"></a>
   <img src="https://img.shields.io/badge/since-2021--10-141413?style=flat-square" alt="since 2021-10">
   <img src="https://img.shields.io/badge/location-Shanghai-141413?style=flat-square" alt="Shanghai">
   <a href="https://pypi.org/project/media-to-doc/"><img src="https://img.shields.io/pypi/v/media-to-doc?style=flat-square&label=PyPI%20media_to_doc&color=d97757" alt="PyPI media_to_doc"></a>
@@ -34,16 +34,19 @@
   <a href="https://github.com/kizemo/ecclaw"><img src="assets/card-ecclaw-v2.png" alt="ecclaw 宣传卡：盯竞品、拆报价、出日报，一气呵成 —— 内嵌浏览器 + 无限画布 + 淘宝 / 1688 / 抖音技能包" width="100%"></a>
 </p>
 
-### FIG.02 · [alpha-file-manager](https://github.com/kizemo/alpha-file-manager)
+### FIG.02 · [FluxFile](https://github.com/kizemo/FluxFile)
 
-基于 Sigma File Manager 二次开发的开源文件管理器。
+基于 Sigma File Manager 二次开发的开源文件管理器，现已更名为 **FluxFile**。
 
 - 技术栈：**Tauri 2 + Rust + Vue 3 + TypeScript**
 - 目录双击直达、快速切换、批量重命名——把文件管理里最不顺手的手感重做一遍
 - 内置 **MCP server**，文件操作可以直接交给 Agent
+- 可注册为 **Windows 默认资源管理器**；卸载时自动把默认资源管理器还给系统
+- 远程与网盘：SFTP / FTP / FTPS，百度网盘 · 夸克网盘 · 阿里云盘 · OneDrive
+- 两栏并排、同步浏览、递归目录比较、批量改名、压缩解压
 
 <p align="center">
-  <a href="https://github.com/kizemo/alpha-file-manager"><img src="assets/card-afm.jpg" alt="alpha-file-manager 官方 logo 与真实界面截图" width="100%"></a>
+  <a href="https://github.com/kizemo/FluxFile"><img src="assets/card-fluxfile.jpg" alt="FluxFile 官方 logo 与真实界面截图" width="100%"></a>
 </p>
 
 ### FIG.03 · [actlog 知行日志](https://github.com/kizemo/actlog)
@@ -161,7 +164,7 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 这不是四件无关的事，是同一件事的**四次重演**：
 
-1. **桌面应用**（`alpha-file-manager`、`weavepage`、`actlog`）—— 操作系统那一层不顺手
+1. **桌面应用**（`FluxFile`、`weavepage`、`actlog`）—— 操作系统那一层不顺手
 2. **Windows 原生**（`fluxing`、`sginput_purify`）—— 输入法那一层不顺手
 3. **音视频流水线**（`media-to-doc`、`ad-cut`、`long-doc-processor`、`FluxVideoDL`）—— 内容加工那一层不顺手
 4. **Agent Skills**（`sql-skill`、`evidence-skill`、`skill-forge`、`loop-engineering`、`agentask-relay`）—— 让 AI 别再犯同样的错
@@ -172,13 +175,14 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 ## 仓库索引
 
-全部 26 个公开仓库（[查看全部 →](https://github.com/kizemo?tab=repositories)）：
+全部 27 个公开仓库（[查看全部 →](https://github.com/kizemo?tab=repositories)）：
 
 | 仓库 | 语言 | 一句话 |
 |---|---|---|
-| [alpha-file-manager](https://github.com/kizemo/alpha-file-manager) | TypeScript | 基于 Sigma File Manager 二次开发的开源文件管理器 |
+| [FluxFile](https://github.com/kizemo/FluxFile) | TypeScript | 基于 Sigma File Manager 二次开发的开源文件管理器，现更名 FluxFile |
 | [actlog](https://github.com/kizemo/actlog) | Dart | 以五项管理为骨架的个人效能桌面工具：日常计划 / 学习管理 / 心态管理同一套底层数据 |
 | [fluxing](https://github.com/kizemo/fluxing) | C++ | RIME 引擎的 Windows 原生前端 fork |
+| [FluxMindmap](https://github.com/kizemo/FluxMindmap) | Rust | （暂无描述） |
 | [weavepage](https://github.com/kizemo/weavepage) | TypeScript | 所见即所得的本地网页编辑器 |
 | [ecclaw](https://github.com/kizemo/ecclaw) | JavaScript | 装在你自己电脑上的电商 AI 桌面端：浏览器 + 无限画布 + 技能包，AI 替你干活且每步可查 |
 | [sginput_purify](https://github.com/kizemo/sginput_purify) | C# | 搜狗输入法附带广告与推广组件的隔离净化工具，可一键还原 |
@@ -209,11 +213,11 @@ RIME 引擎的 Windows 原生前端 fork（**C++ / WTL / TSF**，GPL-3.0）。
 
 | 维度 | 数据 |
 |---|---|
-| 公开仓库 | 26 个（本页精选呈现 9 个） |
+| 公开仓库 | 27 个（本页精选呈现 9 个） |
 | 协议分布 | GPL-3.0 ×2 · MIT ×6 · CC0-1.0 ×1 · 其他 ×4 · 无声明 ×13（GitHub API 口径，2026-12-07） |
 | 语言谱 | TypeScript · Dart · C++ · C# · Python · PowerShell · JavaScript · HTML |
 | 技术栈 | Tauri · Flutter · Dart · Rust · Vue · React · Tiptap · RIME / weasel · WTL · TSF · .NET Framework · Playwright · Edge CDP · MCP server · ffmpeg · faster-whisper · Ollama · SDXL · RapidOCR · Postgres FDW |
-| 发布物 | 1 个 PyPI 包（`media_to_doc`）· 2 个 MCP server（`alpha-file-manager`、`media-to-doc`）· 1 个浏览器扩展（`FluxVideoDL`） |
+| 发布物 | 1 个 PyPI 包（`media_to_doc`）· 2 个 MCP server（`FluxFile`、`media-to-doc`）· 1 个浏览器扩展（`FluxVideoDL`） |
 | 产出 | 2021-10 起持续产出 |
 
 <p align="center">
