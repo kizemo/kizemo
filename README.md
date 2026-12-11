@@ -46,7 +46,7 @@
 - 两栏并排、同步浏览、递归目录比较、批量改名、压缩解压
 
 <p align="center">
-  <a href="https://github.com/kizemo/FluxFile"><img src="assets/card-fluxfile.jpg" alt="FluxFile 官方 logo 与真实界面截图" width="100%"></a>
+  <a href="https://github.com/kizemo/FluxFile"><img src="assets/card-fluxfile.jpg" alt="FluxFile 海报：让海量资料管理，像呼吸一样自然 —— 真实界面截图" width="100%"></a>
 </p>
 
 ### FIG.03 · [actlog 知行日志](https://github.com/kizemo/actlog)
